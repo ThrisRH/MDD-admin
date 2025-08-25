@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_post_blocks",
+  "info": {
+    "displayName": "PostBlock",
+    "icon": "pencil"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

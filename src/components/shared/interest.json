@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_interests",
+  "info": {
+    "displayName": " Interest",
+    "icon": "heart"
+  },
+  "options": {},
+  "attributes": {
+    "interest": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

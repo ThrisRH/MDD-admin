@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cates",
+  "info": {
+    "singularName": "cate",
+    "pluralName": "cates",
+    "displayName": "Cate"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tile": {
+      "type": "string",
+      "maxLength": 25,
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "tile",
+      "required": true
+    },
+    "blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog",
+      "mappedBy": "cate"
+    }
+  }
+}

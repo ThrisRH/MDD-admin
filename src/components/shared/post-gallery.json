@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_post_galleries",
+  "info": {
+    "displayName": "PostGallery",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {},
+  "config": {}
+}

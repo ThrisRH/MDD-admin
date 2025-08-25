@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_about_contacts",
+  "info": {
+    "displayName": "Contact",
+    "icon": "code"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

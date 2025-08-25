@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "comments",
+  "info": {
+    "singularName": "comment",
+    "pluralName": "comments",
+    "displayName": "Comment"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "reader": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::reader.reader",
+      "inversedBy": "comments"
+    },
+    "content": {
+      "type": "text",
+      "maxLength": 1000,
+      "required": true
+    },
+    "blog": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::blog.blog",
+      "inversedBy": "comments"
+    }
+  }
+}

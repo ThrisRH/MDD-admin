@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_my_blogs",
+  "info": {
+    "displayName": "MyBlog",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog"
+    }
+  },
+  "config": {}
+}
