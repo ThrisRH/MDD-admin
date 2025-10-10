@@ -1,19 +1,19 @@
 export default {
   routes: [
     {
-      method: 'GET',
-      path: '/blogs/by-title/:title',   
-      handler: 'blog.findByTitle',     
+      method: "GET",
+      path: "/blogs/by-title/:title",
+      handler: "blog.findByTitle",
       config: {
-        auth: false, 
+        auth: false,
       },
     },
     {
-      method: 'GET',
-      path: '/blogs/by-slug/:slug',   
-      handler: 'blog.findBySlug',     
+      method: "GET",
+      path: "/blogs/by-slug/:slug",
+      handler: "blog.findBySlug",
       config: {
-        auth: false, 
+        auth: false,
       },
     },
   ],

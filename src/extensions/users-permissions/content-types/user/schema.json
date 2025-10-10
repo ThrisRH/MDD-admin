@@ -65,6 +65,20 @@
       "target": "plugin::users-permissions.role",
       "inversedBy": "users",
       "configurable": false
+    },
+    "reader": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::reader.reader",
+      "inversedBy": "users_permissions_user"
+    },
+     "refresh_tokens": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "plugin::refresh-token.token",
+      "mappedBy": "user",
+      "private": true,
+      "configurable": false
     }
   }
 }
