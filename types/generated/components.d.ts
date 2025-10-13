@@ -54,7 +54,6 @@ export interface SharedContent extends Struct.ComponentSchema {
   };
   attributes: {
     content: Schema.Attribute.RichText & Schema.Attribute.Required;
-    image: Schema.Attribute.Media<'images' | 'files'>;
   };
 }
 

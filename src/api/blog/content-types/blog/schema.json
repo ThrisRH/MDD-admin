@@ -29,16 +29,6 @@
       "type": "text",
       "required": true
     },
-    "optionImage": {
-      "type": "component",
-      "component": "shared.image",
-      "repeatable": true
-    },
-    "subContent": {
-      "type": "component",
-      "component": "shared.content",
-      "repeatable": true
-    },
     "cate": {
       "type": "relation",
       "relation": "manyToOne",
@@ -61,6 +51,11 @@
       "type": "uid",
       "targetField": "title",
       "required": true
+    },
+    "subContent": {
+      "type": "richtext",
+      "required": true,
+      "maxLength": 10000
     }
   }
 }
