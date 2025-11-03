@@ -27,10 +27,6 @@
       "relation": "oneToOne",
       "target": "api::author.author"
     },
-    "aboutContent": {
-      "type": "blocks",
-      "required": true
-    },
     "contact": {
       "type": "component",
       "component": "about.contact",
@@ -41,6 +37,11 @@
       "type": "component",
       "component": "about.my-blog",
       "repeatable": false
+    },
+    "aboutContent": {
+      "type": "richtext",
+      "required": true,
+      "maxLength": 10000
     }
   }
 }

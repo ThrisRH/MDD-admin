@@ -14,7 +14,8 @@
     "questionAnswer": {
       "type": "component",
       "component": "ask.question",
-      "repeatable": true
+      "repeatable": true,
+      "required": true
     }
   }
 }
